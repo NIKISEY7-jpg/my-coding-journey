@@ -1,0 +1,23 @@
+<h1 id="num">0</h1>
+<button onclick="plus()">+1</button>
+<button onclick="minus()">-1</button>
+<button onclick="reset()">reset</button>
+
+<script>
+    let count = 0;
+
+    function plus() {
+        count = count + 1;
+        document.getElementById("num").innerText = count;
+    }
+
+    function minus() {
+        count = count - 1;
+        document.getElementById("num").innerText = count;
+    }
+
+    function reset() {
+        count = 0;
+        document.getElementById("num").innerText = count;
+    }
+</script>
