@@ -1,9 +1,10 @@
 <h1 id="msg">hello</h1>
+<input id="box" placeholder="type something">
 <button onclick="show()">click me</button>
 <script>
     let name = "Nikhil";
     let goal = "a job abroad";
     function show() {
-        document.getElementById("msg").innerText = name + " wants " + goal;
+        document.getElementById("msg").innerText = "hello, " +document.getElementById("box").value;
     }
     </script>
