@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>my to-do</title>
+        <style>
+            body { background: #111; color: white; text-align: center; font-family: arial;}
+            input { padding: 10px;}
+            button { padding: 10px 20px; background: orange; color: black; }
+        </style>
+    </head>
+    <body>
+        <h1>my to-do list</h1>
+        <input id="task" placeholder="type a task">
+        <button onclick="addTask()">add</button>
+        <ul id="list"></ul>
+        <script>
+            function addTask() {
+                var task = document.getElementById("task").value;
+                if (task) {
+                    var li = document.createElement("li");
+                    li.textContent = task;
+                    document.getElementById("list").appendChild(li);
+                    document.getElementById("task").value = "";
+                }
+            }
+    </body>
+</html>
