@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            body { background: black; color : white; font-family: Arial; text-align: center; margin-top: 80px; }
+            input { padding: 10px; margin: 5px: border-radius: 8px; border: none; }
+            button { padding: 10px 16px; margin: 5px; background: orange; color: black; border: none; border-radius: 8px; font-weight: bold; cursor: pointer; }
+            #result { font-size: 32px; color: orangered}
+        </style>
+    </head>
+    <body>
+        <h1>calculator</h1>
+        <input id="num1" placeholder="firdt number">
+        <input id="num2" placeholder="second number">
+        <button onclick="add()">add</button>
+        <button onclick="sub()">subtract</button>
+        <button onclick="mul()">multiply</button>
+        <button onclick="div()">division</button>
+                <p id="result"></p>
+        <script>
+            function add() {
+                let a = Number(document.getElementById("num1").value);
+                let b = Number(document.getElementById("num2").value);
+                document.getElementById("result").innerText = a + b;
+            }
+            function sub() {
+                let a = Number(document.getElementById("num1").value);
+                let b = Number(document.getElementById("num2").value);
+                document.getElementById("result").innerText = a - b;
+            }
+            function mul() {
+                let a = Number(document.getElementById("num1").value);
+                let b = Number(document.getElementById("num2").value);
+                document.getElementById("result").innerText = a * b;
+            }  
+            function div() {
+                let a = Number(document.getElementById("num1").value);
+                let b = Number(document.getElementById("num2").value);
+                document.getElementById("result").innerText = a / b;
+            }      
+            
+        </script>
+    </body>
+</html>
